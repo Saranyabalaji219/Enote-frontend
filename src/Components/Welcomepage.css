@@ -1,0 +1,130 @@
+
+.welcome-header {
+  height: 400px;
+  width: 100%;
+  font-family: Arial, sans-serif;
+  background-color: #f6eff4;
+  padding: 2rem;
+}
+.welcome-para{
+  color: black;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+
+}
+.welcome {
+  text-align: center;
+  margin-bottom: 3rem;
+}
+
+.welcome h1 {
+  font-size: 2.2rem;
+  font-weight: bold;
+  color: #111;
+}
+
+.welcome p {
+  font-size: 1.1rem;
+  color: #171616;
+  margin-top: 0.5rem;
+}
+.about-header h2{
+  text-align: center;
+}
+.about {
+  display: flex;
+  justify-content: center;
+  max-width: 800px;
+  margin: 0 auto 4rem auto;
+  line-height: 1.8;
+  border: 2px solid rgb(41, 40, 40);
+  height: 300px;
+  width: 600px;
+  padding: 20px;
+  border-radius: 10px;
+  align-items: center;
+  font-size: 1rem;
+  color: #161515;
+  background-color: #ebe6e9;
+}
+
+.footer-section {
+  text-align: center;
+  background-color: #31394a;
+  color: #d1d5db;
+  padding: 1.5rem;
+}
+.footer-main{
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    
+    align-items: center;
+}
+.footer-title {
+  font-size: 1.2rem;
+  font-weight: bold;
+  margin-bottom: 0.5rem;
+  color: #f11010;
+}
+
+.footer-section p {
+  margin: 0.3rem 0;
+}
+
+.footer-bottom {
+  text-align: center;
+  font-size: 0.9rem;
+  color: #9ca3af;
+  margin-top: 1rem;
+}
+
+
+.welcome-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px;
+}
+
+.nav {  
+    height: 80px;
+    width: 100%;
+    background-color: #ff5757;
+    display: flex;
+    gap: 10px;
+    align-items: center;
+    justify-content: space-between;
+}
+.nav-img{
+    transition: 0.5s;
+}
+.nav-img:hover{
+    transform: scale(1.05);
+}
+.nav-button{
+      padding: 20px;   
+}
+
+.login-btn {
+  background-color: rgb(43, 98, 157);
+  color: white;
+  border: none;
+  border-radius: 15px;
+  cursor: pointer;
+  font-weight: bold;
+}
+.welcome-Logo{
+    height: 80px;
+    width: 88px;
+}
+.login-btn:hover{
+     background-color: rgb(85, 134, 187);
+}
+
+.register-btn {
+  background-color: rgb(157, 6, 157);
+}
+
+.register-btn:hover {
+  background-color: rgb(180, 69, 180);
+}

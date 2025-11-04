@@ -1,0 +1,209 @@
+/* App Container */
+.app {
+  max-width: 800px;
+  margin: 40px auto;
+  padding: 20px;
+  background: #ffffff;
+  border-radius: 12px;
+  box-shadow: 0px 6px 18px rgba(0, 0, 0, 0.1);
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* Header */
+.title {
+  text-align: center;
+  font-size: 32px;
+  color: #2c3e50;
+  margin-bottom: 20px;
+}
+
+.logout-btn {
+  background: #e74c3c;
+  color: white;
+  padding: 8px 14px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  float: right;
+  margin-bottom: 20px;
+}
+
+.logout-btn:hover {
+  background: #c0392b;
+}
+
+/* Input Section */
+.input-section {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  margin-bottom: 30px;
+}
+
+.note-input,
+.note-textarea {
+  padding: 12px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  font-size: 15px;
+  width: 95%;
+  
+}
+
+.note-input:focus,
+.note-textarea:focus {
+  outline: none;
+  border-color: #4a90e2;
+  box-shadow: 0px 0px 6px rgba(74, 144, 226, 0.3);
+}
+
+.add-btn {
+  padding: 12px;
+  background: #4a90e2;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: bold;
+  transition: background 0.3s;
+}
+
+.add-btn:hover {
+  background: #357abd;
+}
+
+/* Notes Section */
+.notes-container {
+  margin-top: 30px;
+}
+
+.notes-heading {
+  font-size: 24px;
+  color: #2c3e50;
+  margin-bottom: 15px;
+}
+
+/* Notes List */
+.notes-list {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.note {
+  background: #f9f9f9;
+  padding: 18px;
+  border-radius: 10px;
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  box-shadow: 0px 3px 10px rgba(0, 0, 0, 0.05);
+}
+
+.note-content {
+  flex-grow: 1;
+  margin-right: 10px;
+}
+
+.note-title {
+  font-size: 18px;
+  font-weight: bold;
+  margin: 0 0 8px;
+  color: #2c3e50;
+}
+
+.note-text {
+  margin: 0;
+  color: #555;
+  line-height: 1.5;
+}
+
+.delete-btn {
+  background: transparent;
+  border: none;
+  color: #e74c3c;
+  font-size: 20px;
+  cursor: pointer;
+}
+
+.delete-btn:hover {
+  color: #c0392b;
+}
+
+/* Empty Text */
+.empty-text {
+  text-align: center;
+  color: #888;
+  font-size: 16px;
+}
+
+
+
+.note-actions {
+  display: flex;
+  gap: 8px;
+}
+
+.edit-btn {
+  background: #f1c40f;
+  border: none;
+  padding: 6px 10px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 16px;
+  color: white;
+}
+
+.edit-btn:hover {
+  background: #d4ac0d;
+}
+
+.cancel-btn {
+  margin-top: 8px;
+  padding: 10px;
+  background: #95a5a6;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+.cancel-btn:hover {
+  background: #7f8c8d;
+}
+
+
+.header {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center; /* centers the h1 */
+  margin-bottom: 20px;
+}
+
+/* Centered title */
+.title {
+  font-size: 30px;
+  color: #2c3e50;
+  margin: 0;
+  text-align: center;
+}
+
+/* Logout button pinned to the left */
+.logout-btn {
+  position: absolute;
+  right: 10px;
+  top: 10px;
+  background: #e74c3c;
+  color: white;
+  padding: 8px 14px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  margin-block: auto;
+}
+
+.logout-btn:hover {
+  background: #c0392b;
+}
